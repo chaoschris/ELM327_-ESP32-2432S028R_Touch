@@ -1,0 +1,17 @@
+# Arduino IDE & Build-Artefakte
+*.hex
+*.elf
+*.bin
+*.map
+build/
+.arduino/
+
+# Betriebssystem-Dateien
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Lokale Editor-Dateien
+.vscode/
+*.bak
+*.tmp
