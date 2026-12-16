@@ -36,4 +36,4 @@ Ein kompaktes, flackerfreies 8-Kachel-Echtzeit-Dashboard für den **Mercedes-Ben
 Bluetooth-Name (`ELM_BT_NAME`), PIN (`ELM_BT_PIN`), Start-Belegung und Warnschwellenwerte können zentral in `w169_obd2_dashboard/config.h` geändert werden.
 
 ## Lizenz
-MIT License – siehe `LICENSE`.
+Dieses Projekt steht unter der MIT-Lizenz – siehe [LICENSE](LICENSE).
